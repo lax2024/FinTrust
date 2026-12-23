@@ -1,0 +1,305 @@
+{
+    "project": "FinTrust",
+    "experiment": "Failure investigation and error characterisation",
+    "test_set_used": false,
+    "observations": 96108,
+    "symbols": 654,
+    "target_dates": 208,
+    "outcome_counts": {
+        "True negative": 78891,
+        "False positive": 15043,
+        "False negative": 1272,
+        "True positive": 902
+    },
+    "temporal_results": [
+        {
+            "observations": 24266,
+            "actual_failures": 551,
+            "detected_failures": 230,
+            "missed_failures": 321,
+            "false_positives": 3854,
+            "true_negatives": 19861,
+            "failure_rate": 0.022706667765597956,
+            "precision": 0.056317335945151814,
+            "recall": 0.41742286751361163,
+            "false_positive_rate": 0.16251317731393633,
+            "selection_rate": 0.3506140278579082,
+            "average_verification_cost": 1.0518420835737246,
+            "period": "Block 1",
+            "start_date": "2023-01-25",
+            "end_date": "2023-04-13"
+        },
+        {
+            "observations": 23839,
+            "actual_failures": 384,
+            "detected_failures": 118,
+            "missed_failures": 266,
+            "false_positives": 2893,
+            "true_negatives": 20562,
+            "failure_rate": 0.016108058223918788,
+            "precision": 0.03918963799402192,
+            "recall": 0.3072916666666667,
+            "false_positive_rate": 0.1233425708804093,
+            "selection_rate": 0.2800033558454633,
+            "average_verification_cost": 0.84001006753639,
+            "period": "Block 2",
+            "start_date": "2023-04-17",
+            "end_date": "2023-06-28"
+        },
+        {
+            "observations": 24017,
+            "actual_failures": 691,
+            "detected_failures": 303,
+            "missed_failures": 388,
+            "false_positives": 3641,
+            "true_negatives": 19685,
+            "failure_rate": 0.028771287005038098,
+            "precision": 0.07682555780933063,
+            "recall": 0.4384949348769899,
+            "false_positive_rate": 0.15609191460173197,
+            "selection_rate": 0.3088645542740559,
+            "average_verification_cost": 0.9265936628221676,
+            "period": "Block 3",
+            "start_date": "2023-06-30",
+            "end_date": "2023-09-12"
+        },
+        {
+            "observations": 23986,
+            "actual_failures": 548,
+            "detected_failures": 251,
+            "missed_failures": 297,
+            "false_positives": 4655,
+            "true_negatives": 18783,
+            "failure_rate": 0.02284666055198866,
+            "precision": 0.05116184264166327,
+            "recall": 0.458029197080292,
+            "false_positive_rate": 0.1986090963392781,
+            "selection_rate": 0.3933544567664471,
+            "average_verification_cost": 1.1800633702993413,
+            "period": "Block 4",
+            "start_date": "2023-09-13",
+            "end_date": "2023-11-29"
+        }
+    ],
+    "volatility_regime_results": [
+        {
+            "observations": 24027,
+            "actual_failures": 140,
+            "detected_failures": 1,
+            "missed_failures": 139,
+            "false_positives": 3,
+            "true_negatives": 23884,
+            "failure_rate": 0.005826778207849503,
+            "precision": 0.25,
+            "recall": 0.007142857142857143,
+            "false_positive_rate": 0.00012559132582576297,
+            "selection_rate": 0.00016647937736712865,
+            "average_verification_cost": 0.000499438132101386,
+            "volatility_regime": "Low"
+        },
+        {
+            "observations": 24027,
+            "actual_failures": 344,
+            "detected_failures": 9,
+            "missed_failures": 335,
+            "false_positives": 303,
+            "true_negatives": 23380,
+            "failure_rate": 0.014317226453573063,
+            "precision": 0.028846153846153848,
+            "recall": 0.02616279069767442,
+            "false_positive_rate": 0.012793987248237132,
+            "selection_rate": 0.013193490656344946,
+            "average_verification_cost": 0.03958047196903484,
+            "volatility_regime": "Medium-low"
+        },
+        {
+            "observations": 24027,
+            "actual_failures": 542,
+            "detected_failures": 71,
+            "missed_failures": 471,
+            "false_positives": 1376,
+            "true_negatives": 22109,
+            "failure_rate": 0.022557955633245932,
+            "precision": 0.04906703524533518,
+            "recall": 0.13099630996309963,
+            "false_positive_rate": 0.05859058973813072,
+            "selection_rate": 0.3199733632996213,
+            "average_verification_cost": 0.9599200898988638,
+            "volatility_regime": "Medium-high"
+        },
+        {
+            "observations": 24027,
+            "actual_failures": 1148,
+            "detected_failures": 821,
+            "missed_failures": 327,
+            "false_positives": 13361,
+            "true_negatives": 9518,
+            "failure_rate": 0.04777958130436592,
+            "precision": 0.05789028345790439,
+            "recall": 0.7151567944250871,
+            "false_positive_rate": 0.583985314043446,
+            "selection_rate": 1.0,
+            "average_verification_cost": 3.0,
+            "volatility_regime": "High"
+        }
+    ],
+    "magnitude_regime_results": [
+        {
+            "observations": 24027,
+            "actual_failures": 409,
+            "detected_failures": 130,
+            "missed_failures": 279,
+            "false_positives": 2804,
+            "true_negatives": 20814,
+            "failure_rate": 0.017022516335788905,
+            "precision": 0.04430811179277437,
+            "recall": 0.31784841075794623,
+            "false_positive_rate": 0.11872300787534931,
+            "selection_rate": 0.25358971157447874,
+            "average_verification_cost": 0.7607691347234361,
+            "magnitude_regime": "Low"
+        },
+        {
+            "observations": 24027,
+            "actual_failures": 456,
+            "detected_failures": 129,
+            "missed_failures": 327,
+            "false_positives": 2583,
+            "true_negatives": 20988,
+            "failure_rate": 0.018978649019852665,
+            "precision": 0.04756637168141593,
+            "recall": 0.28289473684210525,
+            "false_positive_rate": 0.10958381061473844,
+            "selection_rate": 0.2486785699421484,
+            "average_verification_cost": 0.7460357098264453,
+            "magnitude_regime": "Medium-low"
+        },
+        {
+            "observations": 24027,
+            "actual_failures": 475,
+            "detected_failures": 141,
+            "missed_failures": 334,
+            "false_positives": 2571,
+            "true_negatives": 20981,
+            "failure_rate": 0.019769426062346527,
+            "precision": 0.051991150442477874,
+            "recall": 0.2968421052631579,
+            "false_positive_rate": 0.10916270380434782,
+            "selection_rate": 0.2927539851000957,
+            "average_verification_cost": 0.8782619553002872,
+            "magnitude_regime": "Medium-high"
+        },
+        {
+            "observations": 24027,
+            "actual_failures": 834,
+            "detected_failures": 502,
+            "missed_failures": 332,
+            "false_positives": 7085,
+            "true_negatives": 16108,
+            "failure_rate": 0.03471095018104632,
+            "precision": 0.06616580993805193,
+            "recall": 0.6019184652278178,
+            "false_positive_rate": 0.3054801017548398,
+            "selection_rate": 0.5383110667166104,
+            "average_verification_cost": 1.6149332001498315,
+            "magnitude_regime": "High"
+        }
+    ],
+    "error_characteristics": [
+        {
+            "outcome_category": "True positive",
+            "observations": 902,
+            "share_of_holdout": 0.009385274899071877,
+            "mean_context_score": 0.6735552372545303,
+            "mean_volatility_score": 0.03815886022143359,
+            "mean_magnitude_score": 0.00433560520929807,
+            "volatility_probe_rate": 0.8458980044345898,
+            "prediction_magnitude_probe_rate": 0.38802660753880264,
+            "prediction_stability_probe_rate": 0.14855875831485588
+        },
+        {
+            "outcome_category": "False negative",
+            "observations": 1272,
+            "share_of_holdout": 0.013235110500686728,
+            "mean_context_score": 0.3917607348450927,
+            "mean_volatility_score": 0.020003626448853683,
+            "mean_magnitude_score": 0.0010367978188989603,
+            "volatility_probe_rate": 0.0,
+            "prediction_magnitude_probe_rate": 0.009433962264150943,
+            "prediction_stability_probe_rate": 0.008647798742138365
+        },
+        {
+            "outcome_category": "False positive",
+            "observations": 15043,
+            "share_of_holdout": 0.15652182960835725,
+            "mean_context_score": 0.6215607041444109,
+            "mean_volatility_score": 0.034785736216701474,
+            "mean_magnitude_score": 0.0025723110799681587,
+            "volatility_probe_rate": 0.8138004387422721,
+            "prediction_magnitude_probe_rate": 0.3062554011832746,
+            "prediction_stability_probe_rate": 0.08296217509805225
+        },
+        {
+            "outcome_category": "True negative",
+            "observations": 78891,
+            "share_of_holdout": 0.8208577849918841,
+            "mean_context_score": 0.3463485554784535,
+            "mean_volatility_score": 0.01677531613194521,
+            "mean_magnitude_score": 0.0009010635579664912,
+            "volatility_probe_rate": 0.0,
+            "prediction_magnitude_probe_rate": 0.005932235616229988,
+            "prediction_stability_probe_rate": 0.0022943048002940767
+        }
+    ],
+    "missed_failure_count": 1272,
+    "missed_failures_by_block": [
+        {
+            "temporal_block": "Block 1",
+            "missed_failures": 321
+        },
+        {
+            "temporal_block": "Block 2",
+            "missed_failures": 266
+        },
+        {
+            "temporal_block": "Block 3",
+            "missed_failures": 388
+        },
+        {
+            "temporal_block": "Block 4",
+            "missed_failures": 297
+        }
+    ],
+    "missed_failures_by_volatility": [
+        {
+            "volatility_regime": "Low",
+            "missed_failures": 139
+        },
+        {
+            "volatility_regime": "Medium-low",
+            "missed_failures": 335
+        },
+        {
+            "volatility_regime": "Medium-high",
+            "missed_failures": 471
+        },
+        {
+            "volatility_regime": "High",
+            "missed_failures": 327
+        }
+    ],
+    "methodology_notes": [
+        "The existing frozen controller decisions are reused.",
+        "No model fitting or controller tuning is performed.",
+        "Failure labels are used only for retrospective analysis.",
+        "Stock-level counts are descriptive, not permanent risk scores.",
+        "The final independent test dataset is not accessed."
+    ],
+    "output_files": {
+        "temporal": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/failure_investigation_temporal.csv",
+        "error_types": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/failure_investigation_error_types.csv",
+        "volatility": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/failure_investigation_regimes.csv",
+        "magnitude": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/failure_investigation_magnitude.csv",
+        "symbols": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/failure_investigation_symbols.csv"
+    }
+}

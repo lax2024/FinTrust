@@ -1,0 +1,17 @@
+probe_pattern,material_failure,observations
+V0_M0_S0,False,15599
+V0_M0_S0,True,492
+V0_M0_S1,False,180
+V0_M0_S1,True,12
+V0_M1_S0,False,2445
+V0_M1_S0,True,116
+V0_M1_S1,False,176
+V0_M1_S1,True,11
+V1_M0_S0,False,9895
+V1_M0_S0,True,510
+V1_M0_S1,False,361
+V1_M0_S1,True,30
+V1_M1_S0,False,1455
+V1_M1_S0,True,142
+V1_M1_S1,False,531
+V1_M1_S1,True,81

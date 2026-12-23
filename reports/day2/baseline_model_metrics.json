@@ -1,0 +1,71 @@
+{
+    "project": "FinTrust",
+    "experiment": "Initial prediction baselines",
+    "evaluation_split": "validation",
+    "test_set_used": false,
+    "feature_columns": [
+        "return_1d",
+        "return_5d",
+        "return_20d",
+        "volatility_5d",
+        "volatility_20d",
+        "intraday_return",
+        "daily_range_pct",
+        "log_volume",
+        "log_turnover",
+        "log_universe_turnover_63d",
+        "universe_rank_feature"
+    ],
+    "target": "target_next_day_return",
+    "training_rows": 1113492,
+    "validation_rows": 238158,
+    "random_forest_training_rows": 200000,
+    "random_forest_parameters": {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "min_samples_leaf": 20,
+        "max_features": 0.8,
+        "random_state": 42
+    },
+    "metrics": {
+        "zero_return": {
+            "mae": 0.016433943051791418,
+            "rmse": 0.023988848258144475,
+            "directional_accuracy": 0.009040216998799117,
+            "prediction_bias": -0.0007235720912749606,
+            "mean_actual_return": 0.0007235720912749606,
+            "mean_predicted_return": 0.0,
+            "training_seconds": 0.0
+        },
+        "historical_mean": {
+            "mae": 0.016453298497759273,
+            "rmse": 0.023978261176811635,
+            "directional_accuracy": 0.4906112748679448,
+            "prediction_bias": -0.0001253988930688961,
+            "mean_actual_return": 0.0007235720912749606,
+            "mean_predicted_return": 0.0005981731982060632,
+            "training_seconds": 0.0049479007720947266,
+            "training_mean": 0.0005981731982060632
+        },
+        "linear_regression": {
+            "mae": 0.01650698210811595,
+            "rmse": 0.02399112179007252,
+            "directional_accuracy": 0.4953056374339724,
+            "prediction_bias": -6.611492147762423e-07,
+            "mean_actual_return": 0.0007235720912749606,
+            "mean_predicted_return": 0.0007229109178297222,
+            "training_seconds": 0.1885380744934082
+        },
+        "random_forest": {
+            "mae": 0.016452712347780167,
+            "rmse": 0.02392500994015746,
+            "directional_accuracy": 0.49913922689978923,
+            "prediction_bias": -8.090759002133985e-05,
+            "mean_actual_return": 0.0007235720912749606,
+            "mean_predicted_return": 0.0006426645012536206,
+            "training_seconds": 18.50400471687317,
+            "training_sample_size": 200000
+        }
+    },
+    "prediction_file": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/data/processed/baseline_validation_predictions.parquet"
+}

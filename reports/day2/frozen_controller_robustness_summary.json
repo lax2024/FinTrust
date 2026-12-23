@@ -1,0 +1,189 @@
+{
+    "project": "FinTrust",
+    "experiment": "Frozen controller robustness audit",
+    "test_set_used": false,
+    "holdout_observations": 96108,
+    "holdout_start": "2023-01-25",
+    "holdout_end": "2023-11-29",
+    "verification_coverage": 0.3333333333333333,
+    "average_cost": 1.0,
+    "policy_comparison": [
+        {
+            "observations": 96108,
+            "failures": 2174,
+            "detected_failures": 902,
+            "false_positives": 15043,
+            "missed_failures": 1272,
+            "precision": 0.05656945751019128,
+            "recall": 0.41490340386384544,
+            "false_positive_rate": 0.16014435667596397,
+            "flagged": 15945,
+            "policy": "Frozen logistic context model",
+            "verification_coverage": 0.3333333333333333,
+            "average_cost": 1.0
+        },
+        {
+            "observations": 96108,
+            "failures": 2174,
+            "detected_failures": 849,
+            "false_positives": 13949,
+            "missed_failures": 1325,
+            "precision": 0.05737261792134072,
+            "recall": 0.390524379024839,
+            "false_positive_rate": 0.1484978814912598,
+            "flagged": 14798,
+            "policy": "Volatility only",
+            "verification_coverage": 0.3333333333333333,
+            "average_cost": 1.0
+        },
+        {
+            "observations": 96108,
+            "failures": 2174,
+            "detected_failures": 561,
+            "false_positives": 8274,
+            "missed_failures": 1613,
+            "precision": 0.06349745331069609,
+            "recall": 0.2580496780128795,
+            "false_positive_rate": 0.08808312219217748,
+            "flagged": 8835,
+            "policy": "Magnitude only",
+            "verification_coverage": 0.3333333333333333,
+            "average_cost": 1.0
+        }
+    ],
+    "temporal_block_results": [
+        {
+            "observations": 24266,
+            "failures": 551,
+            "detected_failures": 230,
+            "false_positives": 3854,
+            "missed_failures": 321,
+            "precision": 0.056317335945151814,
+            "recall": 0.41742286751361163,
+            "false_positive_rate": 0.16251317731393633,
+            "flagged": 4084,
+            "period": "Block 1",
+            "start_date": "2023-01-25",
+            "end_date": "2023-04-13"
+        },
+        {
+            "observations": 23839,
+            "failures": 384,
+            "detected_failures": 118,
+            "false_positives": 2893,
+            "missed_failures": 266,
+            "precision": 0.03918963799402192,
+            "recall": 0.3072916666666667,
+            "false_positive_rate": 0.1233425708804093,
+            "flagged": 3011,
+            "period": "Block 2",
+            "start_date": "2023-04-17",
+            "end_date": "2023-06-28"
+        },
+        {
+            "observations": 24017,
+            "failures": 691,
+            "detected_failures": 303,
+            "false_positives": 3641,
+            "missed_failures": 388,
+            "precision": 0.07682555780933063,
+            "recall": 0.4384949348769899,
+            "false_positive_rate": 0.15609191460173197,
+            "flagged": 3944,
+            "period": "Block 3",
+            "start_date": "2023-06-30",
+            "end_date": "2023-09-12"
+        },
+        {
+            "observations": 23986,
+            "failures": 548,
+            "detected_failures": 251,
+            "false_positives": 4655,
+            "missed_failures": 297,
+            "precision": 0.05116184264166327,
+            "recall": 0.458029197080292,
+            "false_positive_rate": 0.1986090963392781,
+            "flagged": 4906,
+            "period": "Block 4",
+            "start_date": "2023-09-13",
+            "end_date": "2023-11-29"
+        }
+    ],
+    "volatility_regime_results": [
+        {
+            "observations": 24027,
+            "failures": 140,
+            "detected_failures": 1,
+            "false_positives": 3,
+            "missed_failures": 139,
+            "precision": 0.25,
+            "recall": 0.007142857142857143,
+            "false_positive_rate": 0.00012559132582576297,
+            "flagged": 4,
+            "volatility_regime": "Low"
+        },
+        {
+            "observations": 24027,
+            "failures": 344,
+            "detected_failures": 9,
+            "false_positives": 303,
+            "missed_failures": 335,
+            "precision": 0.028846153846153848,
+            "recall": 0.02616279069767442,
+            "false_positive_rate": 0.012793987248237132,
+            "flagged": 312,
+            "volatility_regime": "Medium-low"
+        },
+        {
+            "observations": 24027,
+            "failures": 542,
+            "detected_failures": 71,
+            "false_positives": 1376,
+            "missed_failures": 471,
+            "precision": 0.04906703524533518,
+            "recall": 0.13099630996309963,
+            "false_positive_rate": 0.05859058973813072,
+            "flagged": 1447,
+            "volatility_regime": "Medium-high"
+        },
+        {
+            "observations": 24027,
+            "failures": 1148,
+            "detected_failures": 821,
+            "false_positives": 13361,
+            "missed_failures": 327,
+            "precision": 0.05789028345790439,
+            "recall": 0.7151567944250871,
+            "false_positive_rate": 0.583985314043446,
+            "flagged": 14182,
+            "volatility_regime": "High"
+        }
+    ],
+    "symbol_concentration": {
+        "top_10_share": 0.057404170308403044,
+        "top_20_share": 0.10965788487951054
+    },
+    "bootstrap_comparison": {
+        "bootstrap_runs": 1000,
+        "mean_recall_difference": 0.024463332383528623,
+        "confidence_interval_95": [
+            0.018148694712249922,
+            0.03191188946939239
+        ],
+        "probability_context_beats_volatility": 1.0
+    },
+    "limitations": [
+        "The holdout has been used in earlier exploratory work.",
+        "This audit does not constitute independent final testing.",
+        "Bootstrap resampling uses target dates as clusters.",
+        "Results are conditional on the existing failure labels.",
+        "Verification costs remain simulated rather than measured.",
+        "The volatility-only comparison is an internal ranking baseline."
+    ],
+    "output_files": {
+        "temporal": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/robustness_temporal_results.csv",
+        "volatility_regimes": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/robustness_volatility_regimes.csv",
+        "policy_comparison": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/robustness_policy_comparison.csv",
+        "symbol_concentration": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/robustness_symbol_concentration.csv"
+    }
+}

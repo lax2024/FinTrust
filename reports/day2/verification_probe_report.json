@@ -1,0 +1,82 @@
+{
+    "project": "FinTrust",
+    "experiment": "Verification probes with chronological training-only threshold calibration",
+    "evaluation_split": "validation",
+    "test_set_used": false,
+    "training_rows": 1113492,
+    "calibration_fit_rows": 888949,
+    "calibration_evaluation_rows": 224543,
+    "validation_rows": 238158,
+    "calibration_training_end_target_date": "2019-11-20",
+    "calibration_evaluation_start_target_date": "2019-11-21",
+    "calibration_evaluation_end_target_date": "2021-10-27",
+    "calibration_model_sample_size": 200000,
+    "final_model_sample_size": 200000,
+    "volatility_threshold": 0.029261843892010413,
+    "volatility_threshold_method": "75th percentile of training-period volatility.",
+    "prediction_magnitude_threshold": 0.0033328069120754276,
+    "prediction_magnitude_threshold_method": "90th percentile of absolute predictions from a calibration model trained on the first 80% of training target dates and evaluated on the final 20% of training target dates.",
+    "stability_perturbation_size": 0.05,
+    "stability_calibration_sample_size": 30000,
+    "stability_threshold": 0.0011007392797715032,
+    "stability_method": "95th percentile of absolute prediction changes on a reproducible sample from the final 20% of training target dates. The calibration model was trained only on the earlier 80%. Every feature was perturbed positively by 5% of its fitting-period standard deviation.",
+    "probe_results": {
+        "volatility_probe": {
+            "true_positives": 2939,
+            "false_positives": 44226,
+            "false_negatives": 3761,
+            "true_negatives": 187232,
+            "precision": 0.062313155941906076,
+            "recall": 0.43865671641791043,
+            "false_positive_rate": 0.19107570271928384,
+            "flagged_observations": 47165,
+            "flag_rate": 0.19804079644605682
+        },
+        "prediction_magnitude_probe": {
+            "true_positives": 1219,
+            "false_positives": 14827,
+            "false_negatives": 5481,
+            "true_negatives": 216631,
+            "precision": 0.07596908886950018,
+            "recall": 0.18194029850746268,
+            "false_positive_rate": 0.06405913815897485,
+            "flagged_observations": 16046,
+            "flag_rate": 0.06737543983405975
+        },
+        "prediction_stability_probe": {
+            "true_positives": 497,
+            "false_positives": 4325,
+            "false_negatives": 6203,
+            "true_negatives": 227133,
+            "precision": 0.1030692658647864,
+            "recall": 0.07417910447761195,
+            "false_positive_rate": 0.01868589549723924,
+            "flagged_observations": 4822,
+            "flag_rate": 0.020247062874226354
+        },
+        "any_probe_triggered": {
+            "true_positives": 3399,
+            "false_positives": 53167,
+            "false_negatives": 3301,
+            "true_negatives": 178291,
+            "precision": 0.060089099459039,
+            "recall": 0.5073134328358209,
+            "false_positive_rate": 0.2297047412489523,
+            "flagged_observations": 56566,
+            "flag_rate": 0.23751459115377185
+        },
+        "all_probes_triggered": {
+            "true_positives": 263,
+            "false_positives": 1583,
+            "false_negatives": 6437,
+            "true_negatives": 229875,
+            "precision": 0.14247020585048753,
+            "recall": 0.03925373134328358,
+            "false_positive_rate": 0.006839253773902825,
+            "flagged_observations": 1846,
+            "flag_rate": 0.00775115679506882
+        }
+    },
+    "methodological_warning": "Thresholds were calibrated without using validation or test observations. The calibration model differs from the final model trained on the full training period, so threshold transfer should be examined. The stability probe uses one simultaneous positive perturbation direction and is not a complete robustness assessment. Probe metrics are validation diagnostics, not final test performance or proof of adaptive-controller effectiveness.",
+    "output_file": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/data/processed/validation_verification_probes.parquet"
+}

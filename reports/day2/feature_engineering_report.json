@@ -1,0 +1,71 @@
+{
+    "project": "FinTrust",
+    "experiment": "Next-session return prediction",
+    "source_panel": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/data/processed/nse_eq_top500_2010_2025.parquet",
+    "output_dataset": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/data/processed/fintrust_features_2012_2025.parquet",
+    "primary_period": "2012-2025",
+    "target": "target_next_day_return",
+    "target_realization_date": "target_date",
+    "feature_columns": [
+        "return_1d",
+        "return_5d",
+        "return_20d",
+        "volatility_5d",
+        "volatility_20d",
+        "intraday_return",
+        "daily_range_pct",
+        "log_volume",
+        "log_turnover",
+        "log_universe_turnover_63d",
+        "universe_rank_feature"
+    ],
+    "excluded_column": {
+        "trades": "Excluded due to missing values."
+    },
+    "rows_before_filtering": 1718048,
+    "rows_after_filtering": 1589457,
+    "unique_symbols": 1627,
+    "unique_feature_dates": 3451,
+    "split_summary": {
+        "train": {
+            "rows": 1113492,
+            "unique_feature_dates": 2414,
+            "feature_date_min": "2012-01-30 00:00:00",
+            "feature_date_max": "2021-10-26 00:00:00",
+            "target_date_min": "2012-01-31 00:00:00",
+            "target_date_max": "2021-10-27 00:00:00"
+        },
+        "validation": {
+            "rows": 238158,
+            "unique_feature_dates": 518,
+            "feature_date_min": "2021-10-27 00:00:00",
+            "feature_date_max": "2023-11-28 00:00:00",
+            "target_date_min": "2021-10-28 00:00:00",
+            "target_date_max": "2023-11-29 00:00:00"
+        },
+        "test": {
+            "rows": 237807,
+            "unique_feature_dates": 519,
+            "feature_date_min": "2023-11-29 00:00:00",
+            "feature_date_max": "2025-12-30 00:00:00",
+            "target_date_min": "2023-11-30 00:00:00",
+            "target_date_max": "2025-12-31 00:00:00"
+        }
+    },
+    "target_date_leakage_checks_passed": true,
+    "missing_values_in_model_columns": {
+        "return_1d": 0,
+        "return_5d": 0,
+        "return_20d": 0,
+        "volatility_5d": 0,
+        "volatility_20d": 0,
+        "intraday_return": 0,
+        "daily_range_pct": 0,
+        "log_volume": 0,
+        "log_turnover": 0,
+        "log_universe_turnover_63d": 0,
+        "universe_rank_feature": 0,
+        "target_next_day_return": 0,
+        "target_date": 0
+    }
+}

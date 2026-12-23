@@ -1,0 +1,23 @@
+{
+  "audit": "miss_decomposition_and_probe_sensitivity",
+  "purpose": "diagnostic_only",
+  "holdout_observations": 96108,
+  "unique_symbols": 654,
+  "unique_target_dates": 208,
+  "total_failures": 2174,
+  "failure_rate": 0.022620385399758604,
+  "selected_observations": 32036,
+  "selection_rate": 0.3333333333333333,
+  "allocation_misses": 780,
+  "allocation_miss_rate_among_failures": 0.35878564857405704,
+  "selected_failures": 1394,
+  "verification_misses": 492,
+  "verification_miss_rate_among_selected_failures": 0.35294117647058826,
+  "detected_failures": 902,
+  "probe_detection_rate_among_selected_failures": 0.6470588235294118,
+  "overall_failure_recall": 0.41490340386384544,
+  "false_alerts": 15043,
+  "precision_among_selected_observations": 0.05656945751019128,
+  "final_test_accessed": false,
+  "controller_modified": false
+}

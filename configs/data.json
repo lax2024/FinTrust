@@ -1,0 +1,34 @@
+{
+  "repo_id": "tejhq/indian-markets",
+  "repo_type": "dataset",
+  "revision": "617e4db6b2cb7a24c2efba53f8b4c043b7eaf849",
+  "raw_dir": "data/raw/tejhq",
+  "report_dir": "reports/day1",
+  "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "year_patterns": [
+    "nse/year={year}/nse_{year}.parquet",
+    "prices_adjusted/nse_{year}.parquet",
+    "actions/nse_{year}.parquet"
+  ],
+  "static_patterns": [
+    "universe/nse_liquid.parquet",
+    "symbol_history/nse*.parquet"
+  ]
+}

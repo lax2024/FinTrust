@@ -1,0 +1,21 @@
+{
+    "project": "FinTrust",
+    "experiment": "Material prediction failure labeling",
+    "evaluation_split": "validation",
+    "test_set_used": false,
+    "failure_definition": "Absolute prediction error greater than the 95th percentile of out-of-sample training calibration errors.",
+    "calibration_quantile": 0.95,
+    "failure_threshold": 0.05959144734626384,
+    "calibration_start_date": "2019-11-20",
+    "calibration_training_rows": 888471,
+    "calibration_training_sample_size": 200000,
+    "calibration_evaluation_rows": 224100,
+    "calibration_error_rate_above_threshold": 0.05,
+    "validation_rows": 238158,
+    "material_failures": 6700,
+    "non_failures": 231458,
+    "validation_failure_rate": 0.02813258425079149,
+    "label_source": "Realized next-session return compared with Random Forest prediction.",
+    "label_independent_of_verification_probes": true,
+    "label_file": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/data/processed/validation_material_failure_labels.parquet"
+}

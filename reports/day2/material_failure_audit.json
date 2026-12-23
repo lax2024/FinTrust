@@ -1,0 +1,295 @@
+{
+    "project": "FinTrust",
+    "analysis": "Material failure label audit",
+    "evaluation_split": "validation",
+    "test_set_used": false,
+    "official_failure_threshold": 0.05959144734626384,
+    "overall": {
+        "observations": 238158,
+        "failures": 6700,
+        "non_failures": 231458,
+        "failure_rate_pct": 2.813258425079149,
+        "mean_absolute_error": 0.016452712347780167,
+        "median_absolute_error": 0.011438406875769365,
+        "p95_absolute_error": 0.04895744856528204,
+        "p99_absolute_error": 0.0816625478958348
+    },
+    "volatility_results": [
+        {
+            "group": "volatility_low",
+            "observations": 59540,
+            "failures": 471,
+            "failure_rate_pct": 0.7910648303661404,
+            "mean_absolute_error": 0.01128381722773245,
+            "median_absolute_error": 0.008003666801817789,
+            "p95_absolute_error": 0.032920626782205115
+        },
+        {
+            "group": "volatility_medium_low",
+            "observations": 59539,
+            "failures": 1038,
+            "failure_rate_pct": 1.7433950855741613,
+            "mean_absolute_error": 0.014775386852123913,
+            "median_absolute_error": 0.010675407768063392,
+            "p95_absolute_error": 0.04231625569941304
+        },
+        {
+            "group": "volatility_medium_high",
+            "observations": 59539,
+            "failures": 1743,
+            "failure_rate_pct": 2.9274929038109474,
+            "mean_absolute_error": 0.01751090605106064,
+            "median_absolute_error": 0.012713971490747482,
+            "p95_absolute_error": 0.050009645359173314
+        },
+        {
+            "group": "volatility_high",
+            "observations": 59540,
+            "failures": 3448,
+            "failure_rate_pct": 5.791064830366141,
+            "mean_absolute_error": 0.022240728861617976,
+            "median_absolute_error": 0.016123849770977264,
+            "p95_absolute_error": 0.06276450177034801
+        }
+    ],
+    "prediction_magnitude_results": [
+        {
+            "group": "prediction_small",
+            "observations": 59541,
+            "failures": 1266,
+            "failure_rate_pct": 2.1262659343981456,
+            "mean_absolute_error": 0.015376232166678327,
+            "median_absolute_error": 0.010897950610266733,
+            "p95_absolute_error": 0.044979260962964306
+        },
+        {
+            "group": "prediction_medium_low",
+            "observations": 59538,
+            "failures": 1356,
+            "failure_rate_pct": 2.2775370351708153,
+            "mean_absolute_error": 0.01523162212593555,
+            "median_absolute_error": 0.010581550476953337,
+            "p95_absolute_error": 0.04583981972728085
+        },
+        {
+            "group": "prediction_medium_high",
+            "observations": 59539,
+            "failures": 1439,
+            "failure_rate_pct": 2.4169032063017517,
+            "mean_absolute_error": 0.015615078255638416,
+            "median_absolute_error": 0.010799883204330828,
+            "p95_absolute_error": 0.04709876657431535
+        },
+        {
+            "group": "prediction_large",
+            "observations": 59540,
+            "failures": 2639,
+            "failure_rate_pct": 4.432314410480349,
+            "mean_absolute_error": 0.019587879836916837,
+            "median_absolute_error": 0.013748891717155449,
+            "p95_absolute_error": 0.0569651957740861
+        }
+    ],
+    "yearly_results": [
+        {
+            "group": "year_2021",
+            "observations": 20075,
+            "failures": 607,
+            "failure_rate_pct": 3.023661270236613,
+            "mean_absolute_error": 0.0179252188488411,
+            "median_absolute_error": 0.013015292854448192,
+            "p95_absolute_error": 0.051231109637445746
+        },
+        {
+            "group": "year_2022",
+            "observations": 114350,
+            "failures": 3859,
+            "failure_rate_pct": 3.3747267162221246,
+            "mean_absolute_error": 0.01793453149332582,
+            "median_absolute_error": 0.012723576577600367,
+            "p95_absolute_error": 0.05212270184141354
+        },
+        {
+            "group": "year_2023",
+            "observations": 103733,
+            "failures": 2234,
+            "failure_rate_pct": 2.153605892049782,
+            "mean_absolute_error": 0.014534262218101633,
+            "median_absolute_error": 0.009953706113777898,
+            "p95_absolute_error": 0.04382760641115507
+        }
+    ],
+    "top_20_securities_by_failure_count": [
+        {
+            "symbol": "SUZLON",
+            "observations": 483,
+            "failures": 46,
+            "mean_absolute_error": 0.028160332834500923,
+            "failure_rate_pct": 9.523809523809524
+        },
+        {
+            "symbol": "JPPOWER",
+            "observations": 518,
+            "failures": 44,
+            "mean_absolute_error": 0.025610814234161814,
+            "failure_rate_pct": 8.494208494208493
+        },
+        {
+            "symbol": "HCC",
+            "observations": 389,
+            "failures": 43,
+            "mean_absolute_error": 0.029205178623153003,
+            "failure_rate_pct": 11.053984575835475
+        },
+        {
+            "symbol": "IDEA",
+            "observations": 518,
+            "failures": 43,
+            "mean_absolute_error": 0.022603374148122853,
+            "failure_rate_pct": 8.301158301158301
+        },
+        {
+            "symbol": "WELCORP",
+            "observations": 518,
+            "failures": 40,
+            "mean_absolute_error": 0.023431597959304808,
+            "failure_rate_pct": 7.722007722007722
+        },
+        {
+            "symbol": "IBREALEST",
+            "observations": 518,
+            "failures": 39,
+            "mean_absolute_error": 0.024907566470510335,
+            "failure_rate_pct": 7.5289575289575295
+        },
+        {
+            "symbol": "TV18BRDCST",
+            "observations": 518,
+            "failures": 39,
+            "mean_absolute_error": 0.02265817098724037,
+            "failure_rate_pct": 7.5289575289575295
+        },
+        {
+            "symbol": "GMDCLTD",
+            "observations": 432,
+            "failures": 37,
+            "mean_absolute_error": 0.02395536063026552,
+            "failure_rate_pct": 8.564814814814815
+        },
+        {
+            "symbol": "JAICORPLTD",
+            "observations": 518,
+            "failures": 36,
+            "mean_absolute_error": 0.02403629719073595,
+            "failure_rate_pct": 6.94980694980695
+        },
+        {
+            "symbol": "HBLPOWER",
+            "observations": 412,
+            "failures": 35,
+            "mean_absolute_error": 0.024740907703267825,
+            "failure_rate_pct": 8.495145631067961
+        },
+        {
+            "symbol": "TRIVENI",
+            "observations": 495,
+            "failures": 35,
+            "mean_absolute_error": 0.02073680296020968,
+            "failure_rate_pct": 7.07070707070707
+        },
+        {
+            "symbol": "BCG",
+            "observations": 336,
+            "failures": 34,
+            "mean_absolute_error": 0.031250108946157054,
+            "failure_rate_pct": 10.119047619047619
+        },
+        {
+            "symbol": "GRSE",
+            "observations": 414,
+            "failures": 34,
+            "mean_absolute_error": 0.02369570307199596,
+            "failure_rate_pct": 8.212560386473431
+        },
+        {
+            "symbol": "RENUKA",
+            "observations": 452,
+            "failures": 34,
+            "mean_absolute_error": 0.02406603678305962,
+            "failure_rate_pct": 7.52212389380531
+        },
+        {
+            "symbol": "ZOMATO",
+            "observations": 495,
+            "failures": 34,
+            "mean_absolute_error": 0.024456641640051686,
+            "failure_rate_pct": 6.8686868686868685
+        },
+        {
+            "symbol": "IBULHSGFIN",
+            "observations": 518,
+            "failures": 34,
+            "mean_absolute_error": 0.023347914664421016,
+            "failure_rate_pct": 6.563706563706563
+        },
+        {
+            "symbol": "RIIL",
+            "observations": 518,
+            "failures": 34,
+            "mean_absolute_error": 0.020859890007510307,
+            "failure_rate_pct": 6.563706563706563
+        },
+        {
+            "symbol": "ADANIPOWER",
+            "observations": 386,
+            "failures": 32,
+            "mean_absolute_error": 0.026203317031410444,
+            "failure_rate_pct": 8.290155440414509
+        },
+        {
+            "symbol": "ELGIEQUIP",
+            "observations": 432,
+            "failures": 32,
+            "mean_absolute_error": 0.02218189852288893,
+            "failure_rate_pct": 7.4074074074074066
+        },
+        {
+            "symbol": "MAZDOCK",
+            "observations": 416,
+            "failures": 31,
+            "mean_absolute_error": 0.02206283185479321,
+            "failure_rate_pct": 7.451923076923077
+        }
+    ],
+    "descriptive_threshold_sensitivity": [
+        {
+            "descriptive_validation_quantile": 0.9,
+            "descriptive_threshold": 0.03680016861771857,
+            "failure_count": 23816,
+            "failure_rate_pct": 10.000083977863435,
+            "interpretation": "Descriptive only; not eligible for controller tuning or final threshold selection."
+        },
+        {
+            "descriptive_validation_quantile": 0.95,
+            "descriptive_threshold": 0.04895744856528204,
+            "failure_count": 11908,
+            "failure_rate_pct": 5.000041988931717,
+            "interpretation": "Descriptive only; not eligible for controller tuning or final threshold selection."
+        },
+        {
+            "descriptive_validation_quantile": 0.975,
+            "descriptive_threshold": 0.06184718333234199,
+            "failure_count": 5954,
+            "failure_rate_pct": 2.5000209944658587,
+            "interpretation": "Descriptive only; not eligible for controller tuning or final threshold selection."
+        },
+        {
+            "descriptive_validation_quantile": 0.99,
+            "descriptive_threshold": 0.0816625478958348,
+            "failure_count": 2382,
+            "failure_rate_pct": 1.0001763535132138,
+            "interpretation": "Descriptive only; not eligible for controller tuning or final threshold selection."
+        }
+    ],
+    "group_analysis_csv": "/Users/lakshminandak/Downloads/FinTrust_India_Milestone1/reports/day2/material_failure_group_analysis.csv"
+}

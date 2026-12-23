@@ -1,0 +1,37 @@
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*secret*
+*token*
+
+# Datasets and generated data
+data/
+*.parquet
+*.csv
+*.csv.gz
+*.feather
+*.pkl
+*.pickle
+
+# Model files
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+checkpoints/
+models/
+
+# Generated reports and temporary files
+*.log
+.DS_Store
